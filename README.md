@@ -72,6 +72,15 @@ Jan 2022 – Mar 2022
 
 ---
 
+## Research Projects
+
+**COSMACT-HVDC, U.S. Department of Energy ARPA-E DC-GRIDS Program** — 2026 – Ongoing
+*Cost-Optimized, Space-Minimized Advanced Converter Topologies for Multi-terminal HVDC* (Lead: The Ohio State University)
+
+* Lead the reliability analysis of the SiC converter modules: failure modes, FMEA, and MTBF estimation.
+
+---
+
 ## Teaching Experience
 
 **ECE 712, UW–Madison**, Teaching Assistant — Spring 2026
