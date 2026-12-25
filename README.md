@@ -28,7 +28,7 @@ Aug 2023 – Expected 2028
 • Advisor: Prof. Jinia Roy
 • GPA: 3.944/4.0
 
-**B.S., Electrical & Electronic Engineering**
+**Bachelor of Science, Electrical & Electronic Engineering**
 Yonsei University, Seoul, Korea
 Mar 2017 – Feb 2023
 • GPA: 4.09/4.3 (top 5%)
@@ -55,9 +55,10 @@ Mar 2017 – Feb 2023
 Aug 2023 – Present
 
 * **Pulsed Power:** Developed converter models and control for high-power pulsed loads, including fixed-frequency regulation of a flashlamp laser driver and stability analysis of gain-scheduled dc–dc converters. Developed solid-state Marx generator drivers and a flat-top high-current compensator for magnetic confinement fusion, and reviewed power electronics for dielectric barrier discharge (DBD).
-* **Active Capacitor Converters:** Analyzed converter topologies and control for high peak-to-average power loads, and delivered a 90-minute peer-reviewed tutorial at IEEE ITEC+EATS 2026.
+* **Active Capacitor Converters:** Sized a virtual-impedance-controlled active capacitor converter (ACC) for a 1 MW shipboard pulsed-load bus with 43% less volume than a passive supercapacitor bank (submitted, IEEE ITEC 2027). Developed a passive-control co-design of a three-level boost ACC that requires only 1/34 of the capacitance of a passive dc link (in preparation).
 * **Renewable Energy:** Reconfigured a TI three-phase GaN inverter board (BOOSTXL-3PHGANINV) as an interleaved buck converter under C2000 control for in-situ PEM electrolyzer impedance measurement, decoupling voltage regulation from current sharing, with measured cell impedance within 5% in magnitude and 1° in phase of a laboratory potentiostat. Designed a multi-port extended-duty-ratio boost converter for hybrid power sources.
 * **AI for Power Electronics:** Developed a physics-informed neural network (PINN) that cuts parameter estimation error from 96% to 11%, and a spiking neural network (SNN) that cuts it from 25.8% to 10.2% at a projected 270× energy reduction.
+* **Power Hardware:** Designed 1.2 kV SiC half-bridge boards and built a 100-to-24 V, 200 kHz synchronous buck converter with a pulsed-load switch under C2000 gain-scheduled control.
 * **Device Characterization:** Guided the design and prototyping of a four-quadrant double-pulse test (DPT) circuit for dynamic on-resistance characterization of monolithic bidirectional GaN switches (MBDSs).
 
 **KoreaTech, Cheonan — Design & Control Laboratory**, Research Assistant
@@ -96,7 +97,7 @@ Jan 2022 – Mar 2022
 **Undergraduate Research, WEMPEC, UW–Madison**, Graduate Mentor (Faculty supervisor: Prof. Jinia Roy)
 
 * **Hande Kong:** Four-quadrant double-pulse testing of monolithic bidirectional GaN switches. First author of an APEC 2026 paper, now a Ph.D. student at Arizona State University.
-* **Charles Stiemke:** Active capacitor converter control for shipboard pulsed loads, and in-situ electrolyzer characterization. Co-author of an IEEE TPEL paper (under revision) and an IEEE TTE manuscript (in preparation).
+* **Charles Stiemke:** Active capacitor converter control for shipboard pulsed loads, and in-situ electrolyzer characterization. Co-author of an IEEE TPEL paper (under review) and an IEEE TTE manuscript (in preparation).
 * **Sukriti Somvanshi:** Orthonormal modal decoupling of coupled-inductor multiphase converters. Co-author of two journal manuscripts in preparation.
 
 ---
@@ -132,7 +133,7 @@ Jan 2022 – Mar 2022
 ## Preprints / Under Review
 
 * **H. Baik**, J. M. Eckert, C. Stiemke, L. Mastropasqua & J. Roy, "Orthonormal Current-Sharing Control of an Interleaved Buck Converter for In-Situ Electrolyzer Characterization via DC-Biased AC Excitation," submitted to *IEEE Transactions on Power Electronics* (under review), 2026.
-* **H. Baik** & J. Roy, "Carrier-Phase Shaping for Differential-Mode EMI Filter Relaxation in an Identified Interleaved Buck Converter," submitted to *IEEE Journal of Emerging and Selected Topics in Power Electronics* (under review), 2026.
+* **H. Baik** & J. Roy, "Carrier-Phase Shaping for Differential-Mode EMI Filter Relaxation in an Identified Interleaved Buck Converter," submitted to *IEEE Journal of Emerging and Selected Topics in Power Electronics* (under revision), 2026.
 * **H. Baik** & J. Roy, "Parametric Instability of Gain-Scheduled DC–DC Converters under Pulsed Loads: Monodromy Analysis and Design Guideline," submitted to *IEEE Transactions on Industrial Electronics* (under review), 2026.
 
 ---
